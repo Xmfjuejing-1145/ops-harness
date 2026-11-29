@@ -1,7 +1,7 @@
 # ops-harness
 Linux 原生运维 Agent 控制面：五档控制权、八层门禁、总管/13 子 Agent、产物资产库、哈希链行为日志。纯 Python 标准库，无第三方运行时依赖。
 [README.md](https://github.com/user-attachments/files/35573808/README.md)
-# ops-harness
+win10版本也可用
 
 一个在 Linux 上原生运行的运维 Agent 控制面：**多模式控制权 + 总管/子 Agent 编排 + 八层门禁 + 产物资产库 + 可验证行为日志**。
 
